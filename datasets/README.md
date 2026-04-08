@@ -12,4 +12,4 @@ Esta carpeta contiene los conjuntos de datos utilizados para entrenar, evaluar o
 
 - Documentar el origen y la licencia de cada dataset.
 - Incluir un archivo `metadata.json` o `README.md` en cada subcarpeta con la descripción del dataset.
-- Evitar incluir datos personales o sensibles.
+- Evitar incluir datos personales o sensibles. Antes de añadir un dataset, revisar que cumple con el RGPD y las políticas internas de privacidad. Ante dudas, consultar con el responsable del proyecto o anonimizar los datos.
